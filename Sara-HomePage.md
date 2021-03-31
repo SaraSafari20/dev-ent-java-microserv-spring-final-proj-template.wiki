@@ -1,21 +1,21 @@
 # Title
 <Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple).>
 
-URL
+### URL
 
 <The URL Structure (path only, no root url)>
 
-Method:
+### Method:
 
 <The request type>
 
-GET | POST | DELETE | PUT
+**GET | POST | DELETE | PUT**
 
-URL Params
+## URL Params
 
 <If URL params exist, specify them in accordance with name mentioned in URL section. Separate into optional and required. Document data constraints.>
 
-Required:
+### Required:
 
 id=[integer]
 
@@ -25,9 +25,9 @@ photo_id=[alphanumeric]
 
 Data Params
 
-<If making a post request, what should the body payload look like? URL Params rules apply here too.>
+**<If making a post request, what should the body payload look like? URL Params rules apply here too.>**
 
-Success Response:
+## Success Response:
 
 <What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!>
 
@@ -47,7 +47,7 @@ Sample Call:
 
 <Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable.>
 
-Notes:
+### Notes:
 
 <This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here.>
 
@@ -55,17 +55,17 @@ EXAMPLE.md
 Show User
 Returns json data about a single user.
 
-URL
+## URL
 
 /users/:id
 
-Method:
+## Method:
 
 GET
 
 URL Params
 
-Required:
+## Required:
 
 id=[integer]
 
@@ -73,7 +73,7 @@ Data Params
 
 None
 
-Success Response:
+## Success Response:
 
 Code: 200
 Content: { id : 12, name : "Michael Bloom" }
