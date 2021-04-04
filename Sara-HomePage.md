@@ -11,6 +11,14 @@
 
 **GET | POST | DELETE | PUT**
 
+GET:
+curl http://localhost:8080/spring-proj-template/printAllUsers
+
+
+POST:
+     curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"first_Name\": \"Sani\", \"last_Name\": \"Safari\", \" address\": \"1799 Landcaster St.\", \" email\": \"sani.sa@gmail.com\", \"CourseId\": \"\", \"ClassType\": \"Online\", \"StudentId\": \"667098\"}" http://localhost:8080/addStudent
+
+
 ## URL Params
 
 <If URL params exist, specify them in accordance with name mentioned in URL section. Separate into optional and required. Document data constraints.>
@@ -23,9 +31,27 @@ Optional:
 
 photo_id=[alphanumeric]
 
-Data Params
+# Data Params:
 
-**<If making a post request, what should the body payload look like? URL Params rules apply here too.>**
+CREATE DATABASE academysara;
+USE academysara;
+CREATE TABLE IF NOT EXISTS academy_registration (
+first_name VARCHAR(255) NOT NULL,
+last_name VARCHAR(255) NOT NULL,
+Address VARCHAR(255),
+Email VARCHAR(50) NOT NULL, 
+CourseId INT AUTO_INCREMENT PRIMARY KEY,
+ClassType VARCHAR(15),
+StudentId INT NOT NULL,
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO academy_registration (first_name, last_name, Address, Email, ClassType, StudentId) VALUES ('Sara','Safari','1799 Lancaster St.','sara.sa@gmail.com', 'Online' , '98527');
+
+INSERT INTO academy_registration (first_name, last_name, Address, Email, ClassType, StudentId) VALUES ('Martin','Vallery','1099 Main St.','martin.va@gmail.com', 'Campus' , '90583');
+
+INSERT INTO academy_registration (first_name, last_name, Address, Email, ClassType, StudentId) VALUES ('Maria','Hun','599 Ross St.','maria.h@gmail.com', 'Online' , '91401');
+
 
 ## Success Response:
 
